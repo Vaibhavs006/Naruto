@@ -2,6 +2,10 @@
 
 A real-time hand-tracking web app that lets you perform iconic Naruto jutsu using your webcam. Choose a character, make hand signs, and watch chakra effects come to life — all running in the browser with zero installation.
 
+[![Watch the Naruto Hand Jutsu demo video](demo/preview.jpg)](demo/naruto-hand-jutsu.mp4)
+
+*▶ Click the image to watch the 20-second demo.*
+
 <br>
 
 ## ✨ Features
