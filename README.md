@@ -70,8 +70,8 @@ naruto/
 ### Run It
 1. **Clone the repo**
    ```bash
-   git clone https://github.com/gprem09/naruto.git
-   cd naruto
+   git clone https://github.com/Vaibhavs006/Naruto.git
+   cd Naruto/naruto
    ```
 
 2. **Serve locally** — open `index.html` via any local server:
